@@ -61,7 +61,7 @@ services:
       - ./pacts:/go/src/app/pacts
 
   cypress:
-    image: cypress/included:15.18.0@sha256:dd99f59c8ef766157ce779222708007e9e7107980552dafdc6f037dd6a382524
+    image: cypress/included:16.5.0@sha256:160c5b9f08a50d3d57dcb979d06ddb21dab0d2e0cc1c30095a4926eba70679ef
     command: run --browser chrome
     entrypoint: cypress
     depends_on:
